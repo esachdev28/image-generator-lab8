@@ -1,5 +1,14 @@
 import React, { useState } from 'react';
 
+/**
+ * SECURITY NOTE:
+ * Do not hardcode your API key below. We use import.meta.env.VITE_HF_API_KEY 
+ * to securely access the key from a .env file during local development.
+ * 
+ * For local development: Create a .env file and add VITE_HF_API_KEY=your_key.
+ * For deployment (Netlify/Vercel): Add the VITE_HF_API_KEY variable in your project settings.
+ */
+
 const App = () => {
   const [prompt, setPrompt] = useState("");
   const [loading, setLoading] = useState(false);
